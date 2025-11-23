@@ -12,8 +12,9 @@ The network was successfully configured, and all devices are able to communicate
 
 The network topology used in this project:
 
-Image:
-
+#### Image
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/f7fc848e-b57e-45a3-9e21-88774ae64ae2" />
+<br>
 
 ## IP Addressing Scheme
 
@@ -46,7 +47,6 @@ This enables full connectivity between all four LANs.
 
 Connected to Router1 via 11.0.0.2 → 11.0.0.3
 ```
-! LAN
 ip route 192.168.2.0 255.255.255.0 11.0.0.3
 ip route 192.168.3.0 255.255.255.0 11.0.0.3
 ip route 192.168.4.0 255.255.255.0 11.0.0.3
@@ -58,11 +58,7 @@ ip route 192.168.4.0 255.255.255.0 11.0.0.3
 ```
 Left = Router0 (11.0.0.3 → 11.0.0.2)
 Right = Router2 (12.0.0.2 → 12.0.0.3)
-
-! Routes going LEFT (to Router0)
 ip route 192.168.1.0 255.255.255.0 11.0.0.2
-
-! Routes going RIGHT (to Router2)
 ip route 192.168.3.0 255.255.255.0 12.0.0.3
 ip route 192.168.4.0 255.255.255.0 12.0.0.3
 ```
@@ -74,11 +70,8 @@ ip route 192.168.4.0 255.255.255.0 12.0.0.3
 Left = Router1 (12.0.0.3 → 12.0.0.2)
 Right = Router3 (13.0.0.2 → 13.0.0.3)
 ```
-! Routes going LEFT (to Router1)
 ip route 192.168.1.0 255.255.255.0 12.0.0.2
 ip route 192.168.2.0 255.255.255.0 12.0.0.2
-
-! Routes going RIGHT (to Router3)
 ip route 192.168.4.0 255.255.255.0 13.0.0.3
 
 ```
@@ -97,13 +90,25 @@ ip route 192.168.3.0 255.255.255.0 13.0.0.2
 
 ## Connectivity Test (Ping Results)
 Test: PC0 → PC7
+```
 C:\> ping 192.168.4.3
+```
+<img width="877" height="889" alt="image" src="https://github.com/user-attachments/assets/233ddf1e-6127-414f-84b3-27ddba60564e" />
+<br>
 
 Test: PC3 → PC5
+```
 C:\> ping 192.168.3.3
+```
+<img width="877" height="889" alt="image" src="https://github.com/user-attachments/assets/8b82c0da-0582-4f2d-8a2c-5d9409750e63" />
+<br>
 
 Test: PC6 → PC1
+```
 C:\> ping 192.168.1.3
+```
+<img width="877" height="889" alt="image" src="https://github.com/user-attachments/assets/7178dacf-8ceb-4c3c-8a11-800021115f8c" />
+<br>
 
 ## Result
 
