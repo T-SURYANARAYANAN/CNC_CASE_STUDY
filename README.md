@@ -1,5 +1,5 @@
 # CNC_CASE_STUDY
-Network Design and Topology Creation
+## Network Design and Topology Creation
 ## Overview
 
 This project demonstrates a multi-router, multi-LAN IPv4 network created using Cisco Packet Tracer.
